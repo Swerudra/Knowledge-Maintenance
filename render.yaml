@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: knowledge-ops
+    runtime: docker
+    plan: free
+    healthCheckPath: /

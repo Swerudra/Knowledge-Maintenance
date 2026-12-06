@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knowledge Ops</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="login" class="login hidden">
+  <form id="loginForm" class="card">
+    <h1>📚 Knowledge Ops</h1>
+    <p class="muted">Knowledge Base Maintenance &amp; Answer Quality Agent</p>
+    <label>Username<input id="u" autocomplete="username" required></label>
+    <label>Password<input id="p" type="password" autocomplete="current-password" required></label>
+    <button class="primary">Sign in</button>
+    <p id="loginErr" class="err"></p>
+    <div class="demo muted">
+      Demo users (password <code>Passw0rd!demo</code>):
+      <div class="chips">
+        <button type="button" data-u="agent1">agent1 · support</button>
+        <button type="button" data-u="manager1">manager1 · manager</button>
+        <button type="button" data-u="sme1">sme1 · expert</button>
+        <button type="button" data-u="admin">admin</button>
+      </div>
+    </div>
+  </form>
+</div>
+<div id="app" class="hidden">
+  <header>
+    <b>📚 Knowledge Ops</b>
+    <nav id="nav"></nav>
+    <span class="spacer"></span>
+    <span id="who" class="muted"></span>
+    <button id="logout">Sign out</button>
+  </header>
+  <main id="main"></main>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>
